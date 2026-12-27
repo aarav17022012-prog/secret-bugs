@@ -1,0 +1,25 @@
+{
+  "id": "search-6",
+  "title": "The closest number",
+  "topic": "search",
+  "paper": "final",
+  "level": 2,
+  "function": "closest",
+  "should": "A sorted list has at least one number and no duplicates. Return the number that is closest to the target. If two numbers are equally close, return the smaller one.",
+  "checks": [
+    {"args": [[1, 5, 9], 6], "expect": 5},
+    {"args": [[1, 5, 9], 3], "expect": 1},
+    {"args": [[4], 100], "expect": 4},
+    {"args": [[1, 5, 9], 0], "expect": 1},
+    {"args": [[1, 5, 9], 20], "expect": 9},
+    {"args": [[1, 5, 9], 5], "expect": 5},
+    {"args": [[1, 5, 9], 7], "expect": 5},
+    {"args": [[1, 5, 9], 8], "expect": 9},
+    {"args": [[1, 2], 2], "expect": 2},
+    {"args": [[-10, 10], 0], "expect": -10},
+    {"args": [[-5, -3], -4], "expect": -5},
+    {"args": [[1, 4], 3], "expect": 4},
+    {"args": [[10, 20, 30, 40], 34], "expect": 30},
+    {"args": [[10, 20, 30, 40], 25], "expect": 20}
+  ]
+}

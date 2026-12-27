@@ -1,0 +1,24 @@
+{
+  "id": "dates-8",
+  "title": "The busy day",
+  "topic": "dates",
+  "paper": "final",
+  "level": 2,
+  "function": "busy_minutes",
+  "should": "Each meeting has a start and an end in minutes. Return how many minutes are covered by at least one meeting. Time that meetings share counts only once. The meetings can be in any order.",
+  "checks": [
+    {"args": [[[0, 30], [20, 60]]], "expect": 60},
+    {"args": [[]], "expect": 0},
+    {"args": [[[10, 20]]], "expect": 10},
+    {"args": [[[0, 10], [20, 30]]], "expect": 20},
+    {"args": [[[0, 60], [10, 20]]], "expect": 60},
+    {"args": [[[0, 10], [10, 20]]], "expect": 20},
+    {"args": [[[20, 30], [0, 10]]], "expect": 20},
+    {"args": [[[0, 100], [10, 20], [30, 40]]], "expect": 100},
+    {"args": [[[0, 10], [0, 10]]], "expect": 10},
+    {"args": [[[0, 10], [0, 20]]], "expect": 20},
+    {"args": [[[5, 15], [10, 20], [18, 25]]], "expect": 20},
+    {"args": [[[0, 50], [40, 45], [60, 70]]], "expect": 60},
+    {"args": [[[30, 40], [0, 5], [3, 8]]], "expect": 18}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "money-6",
+  "title": "The order total",
+  "topic": "money",
+  "paper": "final",
+  "level": 2,
+  "function": "order_total",
+  "should": "Work out what an order costs in cents. Each line is [price, count]. When the count is 10 or more, that line is 10% cheaper. If all the lines together then come to less than 5000, add 500 for delivery. Prices always divide by 10.",
+  "checks": [
+    {"args": [[[100, 10]]], "expect": 1400},
+    {"args": [[[1000, 2]]], "expect": 2500},
+    {"args": [[[100, 11]]], "expect": 1490},
+    {"args": [[[100, 9]]], "expect": 1400},
+    {"args": [[[5000, 1]]], "expect": 5000},
+    {"args": [[[4990, 1]]], "expect": 5490},
+    {"args": [[[550, 10]]], "expect": 5450},
+    {"args": [[[600, 10]]], "expect": 5400},
+    {"args": [[[1000, 1], [2000, 2]]], "expect": 5000},
+    {"args": [[[10, 20], [1000, 1]]], "expect": 1680},
+    {"args": [[[2500, 2]]], "expect": 5000},
+    {"args": [[[100, 10], [100, 10]]], "expect": 2300},
+    {"args": [[[10, 1]]], "expect": 510}
+  ]
+}

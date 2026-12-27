@@ -1,0 +1,24 @@
+{
+  "id": "lists-6",
+  "title": "The longest streak",
+  "topic": "lists",
+  "paper": "final",
+  "level": 2,
+  "function": "longest_streak",
+  "should": "Return the length of the longest run of equal values next to each other. An empty list gives 0.",
+  "checks": [
+    {"args": [[1, 2, 2, 2]], "expect": 3},
+    {"args": [[1, 1, 1, 2]], "expect": 3},
+    {"args": [[]], "expect": 0},
+    {"args": [[5]], "expect": 1},
+    {"args": [[1, 2, 3]], "expect": 1},
+    {"args": [[4, 4]], "expect": 2},
+    {"args": [[1, 1, 2, 2, 2, 1]], "expect": 3},
+    {"args": [[1, 1, 2, 1, 1]], "expect": 2},
+    {"args": [[0, 0, 0, 0]], "expect": 4},
+    {"args": [["a", "a", "b"]], "expect": 2},
+    {"args": [[1, 1, 1, 2, 2]], "expect": 3},
+    {"args": [[1, 1, 2, 2, 2]], "expect": 3},
+    {"args": [[7, 7, 8, 8, 8, 8, 7, 7]], "expect": 4}
+  ]
+}

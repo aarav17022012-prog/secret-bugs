@@ -1,0 +1,24 @@
+{
+  "id": "rules-7",
+  "title": "Undo and redo",
+  "topic": "rules",
+  "paper": "final",
+  "level": 2,
+  "function": "type_text",
+  "should": "Work out the text after a list of commands. A letter is typed at the end of the text. UNDO takes away the last letter, and REDO puts back the letter that was taken away most recently. After a new letter is typed, letters that were taken away before it can't come back. If there's nothing to undo or redo, nothing happens.",
+  "checks": [
+    {"args": [["a", "b", "UNDO", "REDO"]], "expect": "ab"},
+    {"args": [["a", "UNDO", "b", "REDO"]], "expect": "b"},
+    {"args": [[]], "expect": ""},
+    {"args": [["UNDO"]], "expect": ""},
+    {"args": [["REDO"]], "expect": ""},
+    {"args": [["a", "b", "c"]], "expect": "abc"},
+    {"args": [["a", "UNDO", "UNDO", "b"]], "expect": "b"},
+    {"args": [["a", "b", "UNDO", "UNDO", "REDO"]], "expect": "a"},
+    {"args": [["a", "b", "UNDO", "UNDO", "REDO", "REDO"]], "expect": "ab"},
+    {"args": [["a", "b", "UNDO", "c", "REDO"]], "expect": "ac"},
+    {"args": [["a", "UNDO", "REDO", "REDO"]], "expect": "a"},
+    {"args": [["a", "b", "UNDO", "c", "UNDO", "REDO"]], "expect": "ac"},
+    {"args": [["a", "b", "UNDO", "c", "UNDO", "UNDO", "REDO", "REDO", "REDO"]], "expect": "ac"}
+  ]
+}

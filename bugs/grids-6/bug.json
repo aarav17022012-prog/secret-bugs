@@ -1,0 +1,24 @@
+{
+  "id": "grids-6",
+  "title": "Falling stones",
+  "topic": "grids",
+  "paper": "final",
+  "level": 2,
+  "function": "drop_stones",
+  "should": "1 is a stone and 0 is empty. Every stone falls straight down as far as it can, and stones pile up on each other. Return the new grid. It always has at least one row and one column.",
+  "checks": [
+    {"args": [[[1, 0], [0, 0]]], "expect": [[0, 0], [1, 0]]},
+    {"args": [[[1], [0]]], "expect": [[0], [1]]},
+    {"args": [[[0], [0]]], "expect": [[0], [0]]},
+    {"args": [[[1, 1], [0, 0]]], "expect": [[0, 0], [1, 1]]},
+    {"args": [[[1], [1], [0]]], "expect": [[0], [1], [1]]},
+    {"args": [[[1], [0], [1]]], "expect": [[0], [1], [1]]},
+    {"args": [[[0, 1], [0, 0]]], "expect": [[0, 0], [0, 1]]},
+    {"args": [[[1, 1], [1, 1]]], "expect": [[1, 1], [1, 1]]},
+    {"args": [[[1]]], "expect": [[1]]},
+    {"args": [[[0]]], "expect": [[0]]},
+    {"args": [[[1, 0, 1], [0, 0, 1], [0, 1, 0]]], "expect": [[0, 0, 0], [0, 0, 1], [1, 1, 1]]},
+    {"args": [[[0, 0, 1]]], "expect": [[0, 0, 1]]},
+    {"args": [[[0, 1], [1, 0], [0, 0]]], "expect": [[0, 0], [0, 0], [1, 1]]}
+  ]
+}

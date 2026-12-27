@@ -1,0 +1,24 @@
+{
+  "id": "money-8",
+  "title": "A week's pay",
+  "topic": "money",
+  "paper": "final",
+  "level": 2,
+  "function": "wages",
+  "should": "Work out one week's pay from the hours worked each day. Up to 8 hours in a day are paid at the normal rate, and the hours above 8 in that day are paid double. If more than 40 hours were worked in the whole week, add a bonus of 50.",
+  "checks": [
+    {"args": [[8, 8], 10], "expect": 160},
+    {"args": [[10], 10], "expect": 120},
+    {"args": [[], 10], "expect": 0},
+    {"args": [[0], 10], "expect": 0},
+    {"args": [[8, 8, 8, 8, 8], 10], "expect": 400},
+    {"args": [[9, 9, 9, 9, 9], 10], "expect": 550},
+    {"args": [[8, 8, 8, 8, 8, 1], 10], "expect": 460},
+    {"args": [[9, 8, 8, 8, 8], 10], "expect": 470},
+    {"args": [[8], 1], "expect": 8},
+    {"args": [[9], 1], "expect": 10},
+    {"args": [[12, 12, 12, 4], 1], "expect": 52},
+    {"args": [[12, 12, 12, 5], 1], "expect": 103},
+    {"args": [[7, 7, 7, 7, 7, 7], 2], "expect": 134}
+  ]
+}

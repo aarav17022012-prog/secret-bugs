@@ -1,0 +1,25 @@
+{
+  "id": "search-7",
+  "title": "Two that add up",
+  "topic": "search",
+  "paper": "final",
+  "level": 2,
+  "function": "find_pair",
+  "should": "In a sorted list, find two numbers at different positions that add up to the target. Return them as [smaller, bigger], or an empty list if there are none. If several pairs work, return the one with the smallest first number.",
+  "checks": [
+    {"args": [[1, 2, 4, 7], 6], "expect": [2, 4]},
+    {"args": [[1, 2, 4], 8], "expect": []},
+    {"args": [[], 5], "expect": []},
+    {"args": [[5], 10], "expect": []},
+    {"args": [[5, 5], 10], "expect": [5, 5]},
+    {"args": [[1, 2, 3, 4], 5], "expect": [1, 4]},
+    {"args": [[1, 2, 3], 100], "expect": []},
+    {"args": [[-3, 0, 3], 0], "expect": [-3, 3]},
+    {"args": [[1, 3], 6], "expect": []},
+    {"args": [[2, 3, 4], 4], "expect": []},
+    {"args": [[1, 1, 8], 2], "expect": [1, 1]},
+    {"args": [[0, 5], 5], "expect": [0, 5]},
+    {"args": [[1, 2, 3, 9], 5], "expect": [2, 3]},
+    {"args": [[1, 9], 5], "expect": []}
+  ]
+}

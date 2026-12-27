@@ -1,0 +1,24 @@
+{
+  "id": "records-6",
+  "title": "The newest prices",
+  "topic": "records",
+  "paper": "final",
+  "level": 2,
+  "function": "latest_prices",
+  "should": "Each update says what an item costs from a certain day. Return the price from the latest day for every item. The updates can be in any order, and no item has two updates for the same day.",
+  "checks": [
+    {"args": [[{"item": "pen", "day": 1, "price": 10}, {"item": "pen", "day": 5, "price": 50}, {"item": "pen", "day": 3, "price": 30}]], "expect": {"pen": 50}},
+    {"args": [[{"item": "pen", "day": 1, "price": 10}, {"item": "pen", "day": 2, "price": 12}]], "expect": {"pen": 12}},
+    {"args": [[{"item": "pen", "day": 2, "price": 12}, {"item": "pen", "day": 1, "price": 10}]], "expect": {"pen": 12}},
+    {"args": [[]], "expect": {}},
+    {"args": [[{"item": "pen", "day": 1, "price": 10}]], "expect": {"pen": 10}},
+    {"args": [[{"item": "pen", "day": 1, "price": 10}, {"item": "cup", "day": 1, "price": 5}]], "expect": {"pen": 10, "cup": 5}},
+    {"args": [[{"item": "pen", "day": 3, "price": 30}, {"item": "pen", "day": 1, "price": 10}, {"item": "pen", "day": 2, "price": 20}]], "expect": {"pen": 30}},
+    {"args": [[{"item": "pen", "day": 1, "price": 10}, {"item": "pen", "day": 4, "price": 40}, {"item": "pen", "day": 2, "price": 20}, {"item": "pen", "day": 3, "price": 30}]], "expect": {"pen": 40}},
+    {"args": [[{"item": "cup", "day": 2, "price": 7}, {"item": "pen", "day": 1, "price": 3}, {"item": "cup", "day": 1, "price": 6}, {"item": "pen", "day": 2, "price": 4}]], "expect": {"cup": 7, "pen": 4}},
+    {"args": [[{"item": "pen", "day": 1, "price": 10}, {"item": "pen", "day": 10, "price": 100}, {"item": "pen", "day": 9, "price": 90}]], "expect": {"pen": 100}},
+    {"args": [[{"item": "pen", "day": 1, "price": 5}, {"item": "pen", "day": 2, "price": 0}]], "expect": {"pen": 0}},
+    {"args": [[{"item": "pen", "day": 5, "price": 50}, {"item": "pen", "day": 6, "price": 60}, {"item": "pen", "day": 7, "price": 70}]], "expect": {"pen": 70}},
+    {"args": [[{"item": "cup", "day": 1, "price": 1}, {"item": "pen", "day": 1, "price": 1}, {"item": "cup", "day": 3, "price": 3}, {"item": "cup", "day": 2, "price": 2}, {"item": "pen", "day": 3, "price": 9}, {"item": "pen", "day": 2, "price": 8}]], "expect": {"cup": 3, "pen": 9}}
+  ]
+}

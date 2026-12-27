@@ -1,0 +1,24 @@
+{
+  "id": "rules-8",
+  "title": "The heater",
+  "topic": "rules",
+  "paper": "final",
+  "level": 2,
+  "function": "heater",
+  "should": "A heater starts switched off. It switches on when the temperature is below 18, and off when it's above 22. At 18 to 22 it stays as it was. Return 'on' or 'off' for each temperature.",
+  "checks": [
+    {"args": [[17, 20]], "expect": ["on", "on"]},
+    {"args": [[15, 25]], "expect": ["on", "off"]},
+    {"args": [[]], "expect": []},
+    {"args": [[20]], "expect": ["off"]},
+    {"args": [[18]], "expect": ["off"]},
+    {"args": [[17]], "expect": ["on"]},
+    {"args": [[17, 22, 23]], "expect": ["on", "on", "off"]},
+    {"args": [[17, 18]], "expect": ["on", "on"]},
+    {"args": [[25, 20, 17]], "expect": ["off", "off", "on"]},
+    {"args": [[10, 10]], "expect": ["on", "on"]},
+    {"args": [[17, 23, 20]], "expect": ["on", "off", "off"]},
+    {"args": [[16, 19, 21, 24, 21, 19, 17]], "expect": ["on", "on", "on", "off", "off", "off", "on"]},
+    {"args": [[22, 22]], "expect": ["off", "off"]}
+  ]
+}

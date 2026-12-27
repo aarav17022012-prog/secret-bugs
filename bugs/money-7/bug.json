@@ -1,0 +1,24 @@
+{
+  "id": "money-7",
+  "title": "Sharing the costs",
+  "topic": "money",
+  "paper": "final",
+  "level": 2,
+  "function": "balances",
+  "should": "A group of people shares every cost equally. Each payment is [who paid, cents]. Return how many cents each person should get back. The number is negative when somebody still owes money. The total always divides evenly.",
+  "checks": [
+    {"args": [["Ana", "Bo"], [["Ana", 100]]], "expect": {"Ana": 50, "Bo": -50}},
+    {"args": [["Ana", "Bo"], []], "expect": {"Ana": 0, "Bo": 0}},
+    {"args": [["Ana", "Bo"], [["Ana", 100], ["Ana", 100]]], "expect": {"Ana": 100, "Bo": -100}},
+    {"args": [["Ana", "Bo"], [["Ana", 100], ["Bo", 100]]], "expect": {"Ana": 0, "Bo": 0}},
+    {"args": [["Ana"], [["Ana", 70]]], "expect": {"Ana": 0}},
+    {"args": [["Ana", "Bo", "Cy"], [["Cy", 300]]], "expect": {"Ana": -100, "Bo": -100, "Cy": 200}},
+    {"args": [["Ana", "Bo", "Cy"], [["Ana", 30], ["Bo", 60]]], "expect": {"Ana": 0, "Bo": 30, "Cy": -30}},
+    {"args": [["Ana", "Bo"], [["Bo", 40], ["Ana", 20], ["Bo", 40]]], "expect": {"Ana": -30, "Bo": 30}},
+    {"args": [["Ana", "Bo"], [["Ana", 0]]], "expect": {"Ana": 0, "Bo": 0}},
+    {"args": [["Ana", "Bo", "Cy", "Di"], [["Di", 400]]], "expect": {"Ana": -100, "Bo": -100, "Cy": -100, "Di": 300}},
+    {"args": [["Ana"], [["Ana", 50], ["Ana", 50]]], "expect": {"Ana": 0}},
+    {"args": [["Ana", "Bo", "Cy"], [["Ana", 90], ["Ana", 90], ["Ana", 90]]], "expect": {"Ana": 180, "Bo": -90, "Cy": -90}},
+    {"args": [["Ana", "Bo"], [["Ana", 300], ["Bo", 100]]], "expect": {"Ana": 100, "Bo": -100}}
+  ]
+}

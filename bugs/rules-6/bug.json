@@ -1,0 +1,25 @@
+{
+  "id": "rules-6",
+  "title": "A hand of cards",
+  "topic": "rules",
+  "paper": "final",
+  "level": 2,
+  "function": "hand_value",
+  "should": "Add up a hand of cards. Number cards count as their number, and J, Q and K count as 10. An ace, A, counts as 11. While the total is over 21, count one more ace as 1 instead of 11, until the total is 21 or less or no aces are left to change.",
+  "checks": [
+    {"args": [["A", "K"]], "expect": 21},
+    {"args": [["A", "A"]], "expect": 12},
+    {"args": [["A", "A", "A"]], "expect": 13},
+    {"args": [[]], "expect": 0},
+    {"args": [["5", "6"]], "expect": 11},
+    {"args": [["K", "Q", "5"]], "expect": 25},
+    {"args": [["A", "9", "5"]], "expect": 15},
+    {"args": [["A", "A", "9"]], "expect": 21},
+    {"args": [["A", "A", "K"]], "expect": 12},
+    {"args": [["10", "A"]], "expect": 21},
+    {"args": [["A", "A", "A", "A"]], "expect": 14},
+    {"args": [["2", "3", "4"]], "expect": 9},
+    {"args": [["K", "Q", "A"]], "expect": 21},
+    {"args": [["K", "Q", "2", "A"]], "expect": 23}
+  ]
+}

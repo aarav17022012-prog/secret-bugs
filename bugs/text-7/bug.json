@@ -1,0 +1,25 @@
+{
+  "id": "text-7",
+  "title": "Parts of a line",
+  "topic": "text",
+  "paper": "final",
+  "level": 2,
+  "function": "split_line",
+  "should": "Split a line into parts at the commas. A comma between double quotes doesn't split. The quotes always come in pairs, and aren't kept. Two commas next to each other have an empty part between them, a comma at the start or end has an empty part on its outside, and an empty line is one empty part.",
+  "checks": [
+    {"args": ["a,b,c"], "expect": ["a", "b", "c"]},
+    {"args": ["a,"], "expect": ["a", ""]},
+    {"args": [""], "expect": [""]},
+    {"args": [","], "expect": ["", ""]},
+    {"args": [",a"], "expect": ["", "a"]},
+    {"args": ["a,,b"], "expect": ["a", "", "b"]},
+    {"args": ["\"a,b\",c"], "expect": ["a,b", "c"]},
+    {"args": ["a,\"b,c\""], "expect": ["a", "b,c"]},
+    {"args": ["\"\""], "expect": [""]},
+    {"args": ["hello"], "expect": ["hello"]},
+    {"args": ["a b,c d"], "expect": ["a b", "c d"]},
+    {"args": ["\"x\""], "expect": ["x"]},
+    {"args": ["a,\"\""], "expect": ["a", ""]},
+    {"args": ["\"a,b\",\"c,d\""], "expect": ["a,b", "c,d"]}
+  ]
+}

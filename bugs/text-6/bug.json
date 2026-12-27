@@ -1,0 +1,24 @@
+{
+  "id": "text-6",
+  "title": "Lines that fit",
+  "topic": "text",
+  "paper": "final",
+  "level": 2,
+  "function": "wrap_text",
+  "should": "Break a text into lines that are never longer than the width, spaces included. Break only between words, and put as many words on each line as fit. No word is longer than the width. Return the lines as a list. A text without words gives an empty list.",
+  "checks": [
+    {"args": ["ab cd", 4], "expect": ["ab", "cd"]},
+    {"args": ["the cat sat", 7], "expect": ["the cat", "sat"]},
+    {"args": ["", 5], "expect": []},
+    {"args": ["hello", 5], "expect": ["hello"]},
+    {"args": ["ab cd", 5], "expect": ["ab cd"]},
+    {"args": ["a b c d", 3], "expect": ["a b", "c d"]},
+    {"args": ["a b c", 4], "expect": ["a b", "c"]},
+    {"args": ["one two six", 3], "expect": ["one", "two", "six"]},
+    {"args": ["one two six", 6], "expect": ["one", "two", "six"]},
+    {"args": ["one two six", 7], "expect": ["one two", "six"]},
+    {"args": ["I am here now", 20], "expect": ["I am here now"]},
+    {"args": ["I am here now", 8], "expect": ["I am", "here now"]},
+    {"args": ["a", 1], "expect": ["a"]}
+  ]
+}

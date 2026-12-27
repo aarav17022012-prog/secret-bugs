@@ -1,0 +1,24 @@
+{
+  "id": "records-7",
+  "title": "The door log",
+  "topic": "records",
+  "paper": "final",
+  "level": 2,
+  "function": "visitors",
+  "should": "A door keeps a log of [name, 'in' or 'out']. Return [names, most]: the people who are still inside, in alphabetical order, and the most people who were inside at once. The door sometimes writes something twice. Somebody who is already inside can't come in again, and somebody who isn't inside can't go out.",
+  "checks": [
+    {"args": [[["Ana", "in"], ["Bo", "in"], ["Ana", "out"]]], "expect": [["Bo"], 2]},
+    {"args": [[]], "expect": [[], 0]},
+    {"args": [[["Ana", "in"], ["Ana", "in"]]], "expect": [["Ana"], 1]},
+    {"args": [[["Ana", "out"]]], "expect": [[], 0]},
+    {"args": [[["Ana", "in"], ["Ana", "out"]]], "expect": [[], 1]},
+    {"args": [[["Ana", "in"], ["Ana", "in"], ["Ana", "out"]]], "expect": [[], 1]},
+    {"args": [[["Cy", "in"], ["Ana", "in"], ["Bo", "in"]]], "expect": [["Ana", "Bo", "Cy"], 3]},
+    {"args": [[["Ana", "in"], ["Ana", "out"], ["Bo", "in"], ["Bo", "out"]]], "expect": [[], 1]},
+    {"args": [[["Ana", "in"], ["Ana", "out"], ["Ana", "in"]]], "expect": [["Ana"], 1]},
+    {"args": [[["Ana", "in"], ["Ana", "out"], ["Ana", "out"]]], "expect": [[], 1]},
+    {"args": [[["Bo", "in"], ["Ana", "in"], ["Bo", "in"], ["Bo", "out"]]], "expect": [["Ana"], 2]},
+    {"args": [[["Ana", "out"], ["Ana", "in"]]], "expect": [["Ana"], 1]},
+    {"args": [[["Ana", "in"], ["Bo", "in"], ["Ana", "out"], ["Cy", "in"], ["Di", "in"]]], "expect": [["Bo", "Cy", "Di"], 3]}
+  ]
+}
